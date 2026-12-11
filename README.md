@@ -2,7 +2,7 @@
 
 **An AI-driven knowledge graph and knowledge tracing framework for skill gap detection and personalized learning.**
 
-LearnTrace models skills and their prerequisite relationships, estimates learner mastery over time, identifies high-priority skill gaps, and generates personalized learning paths — with an AI tutor, adaptive assessment, and hands-on coding tasks.
+LearnTrace models skills and their prerequisite relationships, estimates learner mastery over time, identifies high-priority skill gaps, and generates personalized learning paths - with an AI tutor, adaptive assessment, and hands-on coding tasks.
 
 ---
 
