@@ -10,15 +10,15 @@ LearnTrace models skills and their prerequisite relationships, estimates learner
 
 Most learning platforms track **course completion**, not **actual mastery**. LearnTrace goes further:
 
-- **Prerequisite-aware intelligence** — finds gaps that block downstream skills, not just low scores
-- **Evidence-based learner model** — mastery inferred from correctness, difficulty, response time, and confidence
-- **Adaptive difficulty** — the next question responds to your last 3 answers
-- **Knowledge decay** — skills lose mastery over time; the app tells you what to revise
-- **Misconception detection** — flags repeated wrong reasoning, not just wrong answers
-- **Theory vs practical** — separates conceptual knowledge from demonstrated application
-- **What-If simulator** — "What if I skip Probability?" projected through the prerequisite DAG
-- **AI tutor** — every wrong answer becomes a 4-part tutoring moment
-- **In-browser Python** — hands-on coding tasks with test-case feedback
+- **Prerequisite-aware intelligence** - finds gaps that block downstream skills, not just low scores
+- **Evidence-based learner model** - mastery inferred from correctness, difficulty, response time, and confidence
+- **Adaptive difficulty** - the next question responds to your last 3 answers
+- **Knowledge decay** - skills lose mastery over time; the app tells you what to revise
+- **Misconception detection** - flags repeated wrong reasoning, not just wrong answers
+- **Theory vs practical** - separates conceptual knowledge from demonstrated application
+- **What-If simulator** - "What if I skip Probability?" projected through the prerequisite DAG
+- **AI tutor** - every wrong answer becomes a 4-part tutoring moment
+- **In-browser Python** - hands-on coding tasks with test-case feedback
 
 ---
 
